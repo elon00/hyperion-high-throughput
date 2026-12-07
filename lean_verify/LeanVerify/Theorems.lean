@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hyperion_high_throughput_reentrancy_blocked
+#print axioms hyperion_high_throughput_underpaid_rejected
+#print axioms hyperion_high_throughput_zero_owner_rejected
+#print axioms hyperion_high_throughput_mint_preserves_cap
+#print axioms hyperion_high_throughput_mint_conserves_supply_diff
+end LeanVerify
